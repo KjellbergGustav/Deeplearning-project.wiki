@@ -10,6 +10,7 @@ The below proposals will be presented during the help session in order to decide
 - [Variational Auto Encoders](http://kvfrans.com/variational-autoencoders-explained/)
     - Generative model
     - Also de-noise
+    - Possibly also compare to a SAE in de-noising performance
 
 ## Prerequisites
 
