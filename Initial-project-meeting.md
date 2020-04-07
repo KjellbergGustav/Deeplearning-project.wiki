@@ -1,5 +1,4 @@
 **2020-04-07**
-hej
 ## Proposals
 The below proposals will be presented during the help session in order to decide a project that can yield a high high grade
 
@@ -15,3 +14,6 @@ The below proposals will be presented during the help session in order to decide
 ## Prerequisites
 
 - We are allowed to use packages like `Keras` or `Tensor flow`
+
+## Next meeting
+- 9/4 13.00-13.20 with TA
