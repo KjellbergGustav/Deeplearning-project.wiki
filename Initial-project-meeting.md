@@ -2,7 +2,7 @@
 ## Proposals
 The below proposals will be presented during the help session in order to decide a project that can yield a high high grade
 
-- Noise reduction of images (NMINST) +2
+- Noise reduction of images (MNIST) +2
     - Number of layers and their relevance
     - Number of nodes in data layer and the effect of that
 - Image compression
