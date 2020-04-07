@@ -10,6 +10,6 @@
 <details open="">
 <summary><b>2. Meetings</b></summary>
 <ul>
-<li><a href="">Home</a></li>
+<li><a href="https://github.com/KjellbergGustav/Deeplearning-project/wiki/Initial-project-meeting">7 April</a></li>
 </ul>
 </details>
