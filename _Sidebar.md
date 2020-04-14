@@ -5,6 +5,9 @@
 <ul>
 <li><a href="">Home</a></li>
 </ul>
+<ul>
+<li><a href="https://github.com/KjellbergGustav/Deeplearning-project/wiki/_new">Papers</a></li>
+</ul>
 </details>
 
 <details open="">
