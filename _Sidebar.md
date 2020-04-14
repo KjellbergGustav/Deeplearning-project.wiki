@@ -6,7 +6,7 @@
 <li><a href="">Home</a></li>
 </ul>
 <ul>
-<li><a href="https://github.com/KjellbergGustav/Deeplearning-project/wiki/_new">Papers</a></li>
+<li><a href="https://github.com/KjellbergGustav/Deeplearning-project/wiki/Papers">Papers</a></li>
 </ul>
 </details>
 
