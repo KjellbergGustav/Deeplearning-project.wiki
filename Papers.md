@@ -42,6 +42,11 @@
 #### Relevant information
 
 + Uses a set of Stacked Sparse Denoising AE&#39;s in order to be able to handle any type of noise, making the network more general as one does not have to have an assumption about how the images might be corupted
+
+## Related projects
+
+#### AMC - SSDA
+[Git](https://github.com/Vraj531/AMC-SSDA)
   
 ## Other relevant material
 
