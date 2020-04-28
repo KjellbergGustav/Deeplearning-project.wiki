@@ -15,4 +15,7 @@
 <ul>
 <li><a href="https://github.com/KjellbergGustav/Deeplearning-project/wiki/Initial-project-meeting">7 April</a></li>
 </ul>
+<ul>
+<li><a href="https://github.com/KjellbergGustav/Deeplearning-project/wiki/28-April">28 April</a></li>
+</ul>
 </details>
